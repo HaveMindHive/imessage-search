@@ -34,5 +34,4 @@ TEST
 NOTES
 - chat.db is opened read-only. The app never writes to it.
 - "Contact" filter uses the handle (phone/email) or group chat name as
-  stored by Messages — no Contacts-framework name resolution is done.
-  Add that later if you want display names instead of raw numbers.
+  stored by Messages; names from Contacts are not looked up.

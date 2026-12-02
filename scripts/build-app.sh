@@ -13,7 +13,7 @@ cd "$(dirname "$0")/.."
 
 APP_NAME="iMessageSearch"
 BUNDLE_ID="com.havemindmedia.imessage-search"
-SIGN_IDENTITY="${SIGN_IDENTITY:-EAFBAD4EF847BDBD7203ADB5A7F7CF983B922DC2}" # Apple Development: Jason Ray (M53BL7N5AV)
+SIGN_IDENTITY="${SIGN_IDENTITY:--}" # "-" = ad-hoc signing; pass your own Apple Development identity to sign with it
 
 swift build -c release
 
